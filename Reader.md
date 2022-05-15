@@ -1,0 +1,1 @@
+Lutikat ovat 15.5.2022 käsittääkseni HID Prox tägejä, itse lukijana käytetään HID Signo 40 lukijaa, joka tukee hyvin suurta määrää erilaisia kortteja. Se ei pysty dekoodaamaan kaikkia vanhoja 125 kHz tägejä, mutta firmis on puukotettu vain lähettämään raakadatan, joten niitäkin voidaan käyttää tunnistautumiseen tässä tarkoituksessa.
