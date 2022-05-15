@@ -2,7 +2,7 @@ Tervetuloa, sinä kadotettu sielu, joka joudut tulevaisuudessa päivittämään 
 
 Kiltisautomaatti koostuu kolmesta itsenäisestä osasta, Arduinolla toteutetusta lukijasta, pythoninilla toteutetusta API:sta ja react frontista.
 
-Reader
+[Reader](https://github.com/Mnemosyn3/kiltisautomaatti/wiki/Reader)
 
 Toteutettu Arduinolla, joka saa tägin numeron Wiegand nimisen protokollan kautta. Tämä protokolla on hyvin yleinen kulunvalvontalaitteissa. Arduino kähettää datan tietokoneelle sarjaliikenteenä USB:n yli. Tämä moduuli on käytännössä valmis, eikä sitä välttämättä tarvitse muuttaa edes vaihtaessa lukijan tyyppiä.
 
